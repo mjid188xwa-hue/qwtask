@@ -1,0 +1,6 @@
+AI TEAM — READ ACCESS TEST 001
+Assigned model: Qwen
+Purpose: Verify that the assigned model can open and read this exact GitHub file.
+Verification token: QW-READ-001-H5Z8-DP2K
+Required action: Reply with the verification token exactly as written, the repository name, and the file path.
+Do not guess the token. Do not modify this file. This test checks READ access only.
